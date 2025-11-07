@@ -1,1 +1,41 @@
-My first repository in Ubuntu
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FoodExpress - About</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+body{background:#fff8f0;color:#333;}
+header{background:#ff4d4d;color:#fff;padding:20px 50px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1000;}
+header h1{font-size:28px;font-weight:bold;letter-spacing:1px;}
+nav a{color:#fff;text-decoration:none;margin-left:25px;font-weight:bold;position:relative;transition:0.3s;}
+nav a::after{content:'';display:block;width:0;height:2px;background:#fff;position:absolute;bottom:-5px;left:0;transition:width 0.3s;}
+nav a:hover::after{width:100%;}
+.about{padding:60px 50px;text-align:center;background:#fff5f0;}
+.about h3{font-size:36px;margin-bottom:20px;}
+.about p{font-size:18px;max-width:800px;margin:0 auto;line-height:1.6;color:#555;}
+footer{background:#e03e3e;color:#fff;text-align:center;padding:20px 50px;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>FoodExpress</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="About.html">About</a>
+    <a href="Contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="about">
+  <h3>About FoodExpress</h3>
+  <p>FoodExpress is your go-to platform for fast, reliable, and delicious food delivery. We partner with top restaurants in your city to bring your favorite meals straight to your door. Fresh, hot, and ready to enjoy!</p>
+</section>
+
+<footer>&copy; 2025 FoodExpress. All Rights Reserved.</footer>
+
+</body>
+</html>

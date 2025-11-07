@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodExpress - Menu</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;scroll-behavior:smooth;}
+    body{background:#fff8f0;color:#333;}
+    header{background:#ff4d4d;color:#fff;padding:20px 50px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1000;transition:0.3s;}
+    header.scrolled{background:#e03e3e;}
+    header h1{font-size:28px;font-weight:bold;letter-spacing:1px;}
+    nav a{color:#fff;text-decoration:none;margin-left:25px;font-weight:bold;position:relative;transition:0.3s;}
+    nav a::after{content:'';display:block;width:0;height:2px;background:#fff;position:absolute;bottom:-5px;left:0;transition:width 0.3s;}
+    nav a:hover::after{width:100%;}
+    .menu{padding:60px 50px;text-align:center;}
+    .menu h3{font-size:36px;margin-bottom:40px;}
+    .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+    .menu-item{background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 10px 20px rgba(0,0,0,0.1);transition:0.3s;cursor:pointer;}
+    .menu-item img{width:100%;height:200px;object-fit:cover;}
+    .menu-item-content{padding:20px;}
+    .menu-item h4{font-size:22px;margin-bottom:10px;}
+    .menu-item p{font-size:16px;color:#666;margin-bottom:10px;}
+    .menu-item span{font-weight:bold;color:#ff4d4d;font-size:18px;}
+    .menu-item:hover{transform:translateY(-10px);box-shadow:0 20px 25px rgba(0,0,0,0.2);}
+    footer{background:#e03e3e;color:#fff;text-align:center;padding:20px 50px;}
+  </style>
+</head>
+<body>
+
+  <header id="header">
+    <h1>FoodExpress</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="About.html">About</a>
+      <a href="Contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="menu">
+    <h3>Our Popular Dishes</h3>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.ewtwRoAQOCo9zFxJBjowDgAAAA?pid=Api&P=0&h=220" alt="Pizza">
+        <div class="menu-item-content"><h4>Margherita Pizza</h4><p>Classic pizza with fresh tomatoes and mozzarella.</p><span>14,000 RWF</span></div>
+      </div>
+      <div class="menu-item">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.Gw8R9DQhznRrYiiognFxgQHaFS?pid=Api&P=0&h=220" alt="Burger">
+        <div class="menu-item-content"><h4>Cheeseburger</h4><p>Juicy beef patty with cheese, lettuce, and tomato.</p><span>10,000 RWF </span></div>
+      </div>
+      <div class="menu-item">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.a0UqLwtbnP7NZJ78_ZqHcwHaE8?pid=Api&P=0&h=220" alt="Pasta">
+        <div class="menu-item-content"><h4>Spaghetti Carbonara</h4><p>Creamy pasta with bacon and parmesan cheese.</p><span>20,000 RWF</span></div>
+      </div>
+      <div class="menu-item">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.4ADqI-pp2LBjFBn-apQjOwHaEo?pid=Api&P=0&h=220" alt="Sushi">
+        <div class="menu-item-content"><h4>Sushi Platter</h4><p>Fresh assorted sushi with wasabi and soy sauce.</p><span>15,000 RWF </span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>&copy; 2025 FoodExpress. All Rights Reserved.</footer>
+
+  <script>
+    window.addEventListener('scroll',()=>{const h=document.getElementById('header');window.scrollY>50?h.classList.add('scrolled'):h.classList.remove('scrolled');});
+  </script>
+</body>
+</html>
